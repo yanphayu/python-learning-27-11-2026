@@ -3,7 +3,7 @@
 # list_name = [value1,value2,...,valueN]
 # access by index,change value,duplicate: ok
 
-foods = ['pizza','bugar',"rice",'donut']
+foods = ["pizza", "bugar", "rice", "donut"]
 
 # List Methods
 # Method	            Description
@@ -20,10 +20,10 @@ foods = ['pizza','bugar',"rice",'donut']
 # sort(key=None, reverse=False)	Sort elements
 
 foods.append("rice")
-foods.insert(1,"chicken")
-foods.extend(["potato","bay srob"])
+foods.insert(1, "chicken")
+foods.extend(["potato", "bay srob"])
 foods.remove("bay srob")
-foods.pop(-1) # remove and return that item
+foods.pop(-1)  # remove and return that item
 # foods.clear()
 # print(foods.index("rice"))
 # print(foods.count("rice"))
@@ -90,4 +90,3 @@ print(foods)
 # print(f"foods[:] = {foods[:]}")
 # print(f"foods[::2] = {foods[::2]}")
 # print(f"foods[::-1] = {foods[::-1]}")
-
