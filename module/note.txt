@@ -1,0 +1,69 @@
+Step 1: What is a Module?
+1. Definition
+Module (ម៉ូឌុល) គឺជា Python file មួយ (.py) ដែលផ្ទុក Code ដូចជា៖
+- Variables (អថេរ)
+- Functions (អនុគមន៍)
+- Classes (ថ្នាក់)
+យើងអាចយក Code ពី Module មួយទៅប្រើក្នុង Python file ផ្សេងទៀតបាន។
+
+2. Why use Modules?
+ស្រមៃថាយើងសរសេរកម្មវិធី Student Management System។
+
+បើដាក់ Code ទាំងអស់ក្នុង File តែមួយ វាអាចធ្វើឱ្យ Project ពិបាកគ្រប់គ្រង។
+
+ជំនួសវិញ យើងអាចបំបែកវាជា Files៖
+student_management/
+│
+├── main.py
+├── student.py
+├── teacher.py
+└── course.py
+
+File	    Responsibility
+main.py	    Main program
+student.py	Student operations
+teacher.py	Teacher operations
+course.py	Course operations
+
+នេះជាអត្ថប្រយោជន៍សំខាន់របស់ Modules៖
+1. Code Reusability (ការប្រើ Code ឡើងវិញ)
+2. Organization (ការរៀបចំ Code)
+3. Maintainability (ភាពងាយស្រួលក្នុងការថែទាំ)
+4. Readability (ភាពងាយស្រួលក្នុងការអាន)
+
+Step 2: import
+យើងបានប្រើ import greeting រួចហើយ។ ឥឡូវនេះយើងសិក្សា Syntax និងរបៀបប្រើវាឱ្យច្បាស់។
+
+Definition: import គឺជា Keyword (ពាក្យគន្លឹះ) ដែលប្រើសម្រាប់នាំយក Module មកប្រើក្នុង Python File។
+
+Syntax:
+    import module_name
+
+Step 3: from ... import
+ជំហានបន្ទាប់យើងរៀនពីរបៀប Import តែ Function ដែលយើងចង់បាន ដោយមិនចាំបាច់ Import Module ទាំងមូល។
+
+Syntax:
+    from module_name import function_name
+
+Step 4: as (Alias)
+Alias (ឈ្មោះហៅក្រៅ) គឺជាការកំណត់ឈ្មោះថ្មីឱ្យ Module ឬ Function ដើម្បីងាយស្រួលសរសេរ។
+1. Module Alias
+    Syntax:
+        import module_name as alias_name
+2. Function Alias
+    Syntax:
+        from module_name import function_name as alias_name
+
+Step 5: Built-in Modules
+1. What is a Built-in Module?
+Built-in Module (ម៉ូឌុលដែលមានស្រាប់) គឺជា Module ដែល Python ផ្ដល់ឱ្យស្រាប់ ដើម្បីឱ្យយើងប្រើប្រាស់មុខងារផ្សេងៗ ដោយមិនចាំបាច់បង្កើតវាដោយខ្លួនឯង។
+
+ឧទាហរណ៍៖
+Module	    Purpose
+math	    Mathematical operations
+random	    Random values
+datetime	Date and time
+os	        Operating system
+sys	        Python runtime
+json	    JSON data
+statistics	Statistical calculations
