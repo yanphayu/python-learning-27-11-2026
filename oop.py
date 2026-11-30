@@ -20,7 +20,7 @@ class Student:
     def input_student(self):
         self.student_id = input("Enter student's id: ")
         self.student_name = input("Enter student's name: ")
-    
+
     def output_student(self):
         print(f"Student's id: {self.student_id}")
         print(f"Student's name: {self.student_name}")
@@ -30,7 +30,7 @@ class Student:
     def chnage_course(cls,course):
         if course not in ["C++","C","C#"]:
             cls.student_course = course
-        else: 
+        else:
             print("Invalid course!")
 
     @staticmethod
